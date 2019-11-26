@@ -1,4 +1,4 @@
-**Here is a list of all default configuration files.**
+# Here is a list of all default configuration files.
 
 **Tournaments:**
   * [bb_cd.yml](https://pastebin.com/pP3UEPux)
