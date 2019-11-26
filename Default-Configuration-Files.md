@@ -7,3 +7,8 @@
   * [bb_tm.yml](https://pastebin.com/bjBwjYsJ)
   * [bb_ts.yml](https://pastebin.com/PgZF0R2x)
   * [bb_tw.yml](https://pastebin.com/HVcb8z9G)
+
+Misc Files:
+* [config.yml](https://pastebin.com/VrG7dama)
+* [messages.yml](https://pastebin.com/GUUw2ahC)
+* [permissions.yml](https://pastebin.com/dXReirtf)
