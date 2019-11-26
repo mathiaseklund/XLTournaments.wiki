@@ -1,6 +1,6 @@
 **Here is a list of all default configuration files.**
 
-Tournaments:
+**Tournaments:**
   * [bb_cd.yml](https://pastebin.com/pP3UEPux)
   * [bb_cs.yml](https://pastebin.com/jkjbjni8)
   * [bb_td.yml](https://pastebin.com/VdEY801Y)
