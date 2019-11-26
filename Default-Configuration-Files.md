@@ -8,7 +8,7 @@
   * [bb_ts.yml](https://pastebin.com/PgZF0R2x)
   * [bb_tw.yml](https://pastebin.com/HVcb8z9G)
 
-GUIs:
+**GUIs:**
 * [cdaily.yml](https://hastebin.com/etezenimis.pl)
 * [cmenu.yml](https://hastebin.com/dudasohagu.makefile)
 * [cmonthly.yml](https://hastebin.com/ufobacapaq.pl)
